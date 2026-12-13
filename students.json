@@ -1,0 +1,24 @@
+{
+    "S001": {
+        "name": "Aarav Sharma",
+        "age" : 20,
+        "email": "aarav.sharma@example.com",
+        "course": "Python",
+        "marks": 92
+    },
+    "S002": {
+        "name": "Diya Patel",
+        "age" : 21,
+        "email": "divya.patel@example.com",
+        "course": "Data Science",
+        "marks": 85
+    },
+    "S003": {
+        "name": "Rohan Verma",
+        "age" : 19,
+        "email": "rohan.verma@example.com",
+        "course": "Python",
+        "marks": 54
+    }
+
+}
