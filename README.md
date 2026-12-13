@@ -70,8 +70,3 @@ The project was built in stages to show how a real API grows:
 - Connecting an API to PostgreSQL with SQLAlchemy and dependency injection
 - Containerizing an application with Docker and deploying it to the cloud
 
-```
-## Acknowledgements
-
-Built while following the FastAPI course by Tanishq Vyas on the Sheryians AI School YouTube channel.
-```
