@@ -74,3 +74,4 @@ The project was built in stages to show how a real API grows:
 ## Acknowledgements
 
 Built while following the FastAPI course by Tanishq Vyas on the Sheryians AI School YouTube channel.
+```
