@@ -55,21 +55,32 @@ SORT_ORDER = ["asc", "desc"]
 
 @app.get("/sort")  
 def sort_student(
-    sort_by : str,
-    order : str
+    sort_by : str = Query(None, description="Sort by marks, name, age", example =["marks"]),
+    order : str = Query(None, description="asc or desc", example =["asc"])
 ):
     #If the given sort_by input doesnt match then,
     if sort_by not in SORT_FIELDS:
         raise HTTPException(
             status_code= 404,
-            detail= f"Invalid sort_by '{sort_by}. Choose from {SORT_FIELDS}"
+            detail= f"Invalid sort_by '{sort_by}' Choose from {SORT_FIELDS}"
         )
     
     #If the given sort_order input doesnt match then,
     if order not in SORT_ORDER:
         raise HTTPException(
             status_code= 404,
-            detail= f"Invalid order '{order}. Choose from {SORT_ORDER}"
+            detail= f"Invalid order '{order}' Choose from {SORT_ORDER}"
         )
 
     data = load_data()
+    #step-1 Turn the dictionary into a list, putting the ID inside each student
+    student = []
+    for student_id, info in data.items():
+        info["id"] = student_id
+        student.append(info)
+
+    #step-2 Sort the list by the choosen field
+    reverse = (order == "desc")
+    sorted_students = sorted(student, key= lambda s: s[sort_by], reverse = reverse)   
+
+    return sorted_students 
