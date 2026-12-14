@@ -19,6 +19,20 @@
         "email": "rohan.verma@example.com",
         "course": "Python",
         "marks": 54
+    },
+    "S004": {
+        "name": "Ananya Iyer",
+        "age" : 22,
+        "email": "ananya.iyer@example.com",
+        "course": "Web Development",
+        "marks": 78
+    },
+    "S005": {
+        "name": "Kabir Singh",
+        "age" : 20,
+        "email": "kabir.singh@example.com",
+        "course": "Data Science",
+        "marks": 54
     }
 
 }
